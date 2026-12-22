@@ -29,6 +29,8 @@ import org.lwjgl.glfw.GLFW;
 public final class FoodScenes implements FabricClientGameTest {
     private static final int GUIDE_PAGES = 6;
     private static final double SCROLL = -6;
+    /** 远大于图鉴长度，滚动条会停在底。 */
+    private static final double SCROLL_TO_END = -200;
 
     @Override
     public void runTest(ClientGameTestContext context) {
@@ -51,6 +53,9 @@ public final class FoodScenes implements FabricClientGameTest {
                 shoot(context, "food-guide-" + page);
                 context.getInput().scroll(SCROLL);
             }
+            context.getInput().scroll(SCROLL_TO_END);
+            context.waitTicks(2);
+            shoot(context, "food-guide-end");
             Files.writeString(Path.of("..", "food-client-results.txt"), "success=true\n");
         } catch (IOException failure) {
             throw new UncheckedIOException(failure);
