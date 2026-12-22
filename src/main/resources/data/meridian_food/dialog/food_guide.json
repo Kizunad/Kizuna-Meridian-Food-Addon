@@ -1,0 +1,476 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_food.title"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:coarse_tea",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/coarse_tea"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.coarse_tea",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.coarse_tea.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:green_tea",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/green_tea"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.green_tea",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.green_tea.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:ginger_tea",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/ginger_tea"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.ginger_tea",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.ginger_tea.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:turbid_wine",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/turbid_wine"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.turbid_wine",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.turbid_wine.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:yellow_wine",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/yellow_wine"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.yellow_wine",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.yellow_wine.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:strong_liquor",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/strong_liquor"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.strong_liquor",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.strong_liquor.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:mantou",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/mantou"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.mantou",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.mantou.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:shaobing",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/shaobing"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.shaobing",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.shaobing.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:baozi",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/baozi"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.baozi",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.baozi.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:yangchun_noodles",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/yangchun_noodles"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.yangchun_noodles",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.yangchun_noodles.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:wonton",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/wonton"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.wonton",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.wonton.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:congee",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/congee"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.congee",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.congee.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:braised_beef",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/braised_beef"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.braised_beef",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.braised_beef.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:roast_chicken",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/roast_chicken"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.roast_chicken",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.roast_chicken.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:cured_meat",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/cured_meat"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.cured_meat",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.cured_meat.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:dried_tofu",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/dried_tofu"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.dried_tofu",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.dried_tofu.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:tea_egg",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/tea_egg"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.tea_egg",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.tea_egg.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:fried_beans",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/fried_beans"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.fried_beans",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.fried_beans.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:pickles",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/pickles"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.pickles",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.pickles.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:rice_cake",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/rice_cake"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.rice_cake",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.rice_cake.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:tanghulu",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/tanghulu"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "item.meridian_food.tanghulu",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "item.meridian_food.tanghulu.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "guide.meridian_food.usage"
+      }
+    }
+  ]
+}

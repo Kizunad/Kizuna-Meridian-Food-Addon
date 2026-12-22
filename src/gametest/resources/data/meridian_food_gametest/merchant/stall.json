@@ -1,0 +1,28 @@
+{
+  "leaning": "neutral",
+  "post": {
+    "settlement": "meridian_food_gametest:nowhere",
+    "house": "counter"
+  },
+  "daily": 2,
+  "till": 64,
+  "skin": "smith_keeper",
+  "calm": "arms_folded",
+  "wares": [
+    {
+      "stack": {
+        "id": "meridian_food:coarse_tea"
+      },
+      "price": 2,
+      "count": 3
+    },
+    {
+      "stack": {
+        "id": "meridian_food:mantou"
+      },
+      "price": 3,
+      "count": 3
+    }
+  ],
+  "buys": []
+}

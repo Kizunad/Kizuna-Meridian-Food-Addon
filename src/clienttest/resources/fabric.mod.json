@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_food_clienttest",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {"fabric-client-gametest": ["dev.kizuna.meridian.food.clienttest.FoodScenes"]},
+  "depends": {"meridian_food": "*"}
+}

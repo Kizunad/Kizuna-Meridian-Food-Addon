@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_food_gametest",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "dev.kizuna.meridian.food.FoodGameTest",
+      "dev.kizuna.meridian.merchants.FoodStallGameTest"
+    ]
+  },
+  "depends": {
+    "meridian_food": "*",
+    "meridian_merchants": "*"
+  }
+}

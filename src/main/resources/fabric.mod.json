@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_food",
+  "version": "${version}",
+  "name": "经脉 - 吃食茶酒",
+  "contact": {
+    "homepage": "https://github.com/Kizunad/Kizuna-Meridian-Food-Addon",
+    "sources": "https://github.com/Kizunad/Kizuna-Meridian-Food-Addon",
+    "issues": "https://github.com/Kizunad/Kizuna-Meridian-Food-Addon/issues"
+  },
+  "description": "Street food, tea and wine to eat and drink, with no special effects.\n市井吃食、茶和酒，只管吃喝，没有特殊效果。",
+  "authors": [
+    "Kizunad"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "assets/meridian_food/icon.png",
+  "environment": "*",
+  "depends": {
+    "java": ">=25",
+    "minecraft": "26.2",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "dev.kizuna.meridian.food.FoodMod"
+    ]
+  }
+}
