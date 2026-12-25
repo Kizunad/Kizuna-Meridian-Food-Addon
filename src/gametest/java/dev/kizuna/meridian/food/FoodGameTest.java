@@ -12,6 +12,8 @@ import java.util.List;
 import java.util.UUID;
 import java.util.stream.Stream;
 import net.fabricmc.fabric.api.gametest.v1.GameTest;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTestHelper;
@@ -25,7 +27,11 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.Vec3;
 
 /** 每样都真的吃一遍：动作对、涨的饱食度对、扣一份、碗装的还碗。 */
 public final class FoodGameTest {
@@ -91,16 +97,62 @@ public final class FoodGameTest {
         try (var reader = new InputStreamReader(test.getLevel().getServer().getResourceManager().open(file),
                 StandardCharsets.UTF_8)) {
             var body = JsonParser.parseReader(reader).getAsJsonObject().getAsJsonArray("body");
-            test.assertTrue(body.size() == FoodKind.values().length + 1, "图鉴条数不对：" + body.size());
+            var tableware = Stream.of(Tableware.values()).filter(kind -> kind.served == null).toList();
+            test.assertTrue(body.size() == FoodKind.values().length + tableware.size() + 1, "图鉴条数不对：" + body.size());
             for (FoodKind kind : FoodKind.values()) {
                 String id = body.get(kind.ordinal()).getAsJsonObject().getAsJsonObject("item").get("id").getAsString();
                 test.assertTrue(id.equals("meridian_food:" + kind.path()), "图鉴第 " + kind.ordinal() + " 条不对：" + id);
+            }
+            for (Tableware kind : tableware) {
+                int at = FoodKind.values().length + kind.ordinal();
+                String id = body.get(at).getAsJsonObject().getAsJsonObject("item").get("id").getAsString();
+                test.assertTrue(id.equals("meridian_food:" + kind.path()), "图鉴第 " + at + " 条不对：" + id);
             }
         } catch (IOException broken) {
             throw new UncheckedIOException(broken);
         }
         var registry = test.getLevel().registryAccess().lookupOrThrow(Registries.DIALOG);
         test.assertTrue(registry.get(Identifier.parse("meridian_food:food_guide")).isPresent(), "图鉴没有登记");
+        test.succeed();
+    }
+
+    @GameTest(maxTicks = 100)
+    public void tablewareStandsOnATableAndFallsWithIt(GameTestHelper test) {
+        var table = new BlockPos(3, 1, 3);
+        var spot = table.above();
+        ServerPlayer player = diner(test);
+        for (Tableware kind : Tableware.values()) {
+            test.setBlock(table, Blocks.OAK_PLANKS);
+            var stack = new ItemStack(FoodMod.block(kind));
+            player.setItemInHand(InteractionHand.MAIN_HAND, stack);
+            var hit = new BlockHitResult(Vec3.atBottomCenterOf(test.absolutePos(spot)), Direction.UP,
+                    test.absolutePos(table), false);
+            test.assertTrue(stack.useOn(new UseOnContext(player, InteractionHand.MAIN_HAND, hit)).consumesAction(),
+                    kind + " 摆不上桌");
+            test.assertBlockPresent(FoodMod.block(kind), spot);
+            test.assertTrue(player.getMainHandItem().isEmpty(), kind + " 摆下后手里还有");
+            test.setBlock(table, Blocks.AIR);
+            test.assertBlockPresent(Blocks.AIR, spot);
+            test.assertItemEntityPresent(FoodMod.block(kind).asItem(), spot, 2);
+            test.assertFalse(FoodMod.block(kind).defaultBlockState()
+                    .canSurvive(test.getLevel(), test.absolutePos(spot)), kind + " 能悬空摆");
+        }
+        leave(player);
+        test.succeed();
+    }
+
+    @GameTest(maxTicks = 100)
+    public void gingerTeaIsDrunkWhereItCannotStand(GameTestHelper test) {
+        var wall = new BlockPos(3, 3, 3);
+        test.setBlock(wall, Blocks.OAK_PLANKS);
+        ServerPlayer player = diner(test);
+        var stack = new ItemStack(FoodMod.item(FoodKind.GINGER_TEA));
+        player.setItemInHand(InteractionHand.MAIN_HAND, stack);
+        var hit = new BlockHitResult(Vec3.atCenterOf(test.absolutePos(wall)), Direction.NORTH, test.absolutePos(wall), false);
+        stack.useOn(new UseOnContext(player, InteractionHand.MAIN_HAND, hit));
+        test.assertTrue(player.isUsingItem() && player.getUseItem().is(FoodMod.item(FoodKind.GINGER_TEA)), "对着墙没喝起来");
+        test.assertBlockPresent(Blocks.AIR, wall.north());
+        leave(player);
         test.succeed();
     }
 

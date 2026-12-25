@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_food:block/wine_bowl"
+    },
+    "facing=west": {
+      "model": "meridian_food:block/wine_bowl",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_food:block/wine_bowl",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_food:block/wine_bowl",
+      "y": 270
+    }
+  }
+}

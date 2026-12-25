@@ -1,13 +1,13 @@
 {
   "itemGroup.meridian_food": "Food, Tea and Wine",
   "guide.meridian_food.title": "Food, Tea and Wine Guide",
-  "guide.meridian_food.usage": "Hold right-click to eat or drink. Tea and wine can be drunk even when full and have no other effects.",
+  "guide.meridian_food.usage": "Hold right-click to eat or drink. Tea and wine can be drunk even when full and have no other effects. Right-click a surface to set tableware down; hit it once to pick it up.",
   "item.meridian_food.coarse_tea": "Coarse Tea",
   "item.meridian_food.coarse_tea.description": "Cheap dark tea served in a big bowl.",
   "item.meridian_food.green_tea": "Green Tea",
   "item.meridian_food.green_tea.description": "Clear green tea steeped in a lidded cup.",
   "item.meridian_food.ginger_tea": "Ginger Tea",
-  "item.meridian_food.ginger_tea.description": "A small pot of tea boiled with old ginger.",
+  "item.meridian_food.ginger_tea.description": "A small pot of tea boiled with old ginger. Drink it, or set the pot out on a table.",
   "item.meridian_food.turbid_wine": "Turbid Wine",
   "item.meridian_food.turbid_wine.description": "Home-brewed rice wine, left unfiltered.",
   "item.meridian_food.yellow_wine": "Yellow Wine",
@@ -43,5 +43,12 @@
   "item.meridian_food.rice_cake": "Rice Cake",
   "item.meridian_food.rice_cake.description": "Sweet steamed cake of rice flour.",
   "item.meridian_food.tanghulu": "Tanghulu",
-  "item.meridian_food.tanghulu.description": "Hawthorn berries on a stick in a sugar shell."
+  "item.meridian_food.tanghulu.description": "Hawthorn berries on a stick in a sugar shell.",
+  "block.meridian_food.celadon_teacup": "Celadon Teacup",
+  "block.meridian_food.celadon_teacup.description": "A cup of tea on its saucer, both in celadon. Hold it, or set it on a table.",
+  "block.meridian_food.wine_ewer": "Black-Glazed Wine Ewer",
+  "block.meridian_food.wine_ewer.description": "A round-bellied ewer in black glaze, its mouth stopped with red cloth. Carry it, or set it on a table.",
+  "block.meridian_food.wine_bowl": "Wine Bowl",
+  "block.meridian_food.wine_bowl.description": "A coarse porcelain bowl, more than half full of rice wine. Hold it, or put it on a table.",
+  "block.meridian_food.ginger_tea": "Ginger Tea"
 }

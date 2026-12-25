@@ -1,13 +1,13 @@
 {
   "itemGroup.meridian_food": "吃食茶酒",
   "guide.meridian_food.title": "吃食茶酒图鉴",
-  "guide.meridian_food.usage": "按住右键食用或饮用。茶和酒不饿时也能喝，没有其他效果。",
+  "guide.meridian_food.usage": "按住右键食用或饮用。茶和酒不饿时也能喝，没有其他效果。对着桌面右键摆下，碰一下就收回来。",
   "item.meridian_food.coarse_tea": "粗茶",
   "item.meridian_food.coarse_tea.description": "大碗盛的便宜茶，茶色深。",
   "item.meridian_food.green_tea": "清茶",
   "item.meridian_food.green_tea.description": "盖碗里泡的绿茶，汤色清亮。",
   "item.meridian_food.ginger_tea": "姜茶",
-  "item.meridian_food.ginger_tea.description": "加了老姜煮的茶，一小壶。",
+  "item.meridian_food.ginger_tea.description": "加了老姜煮的茶，一小壶。拿着喝，或者连壶摆上桌。",
   "item.meridian_food.turbid_wine": "浊酒",
   "item.meridian_food.turbid_wine.description": "自家酿的米酒，没有滤清。",
   "item.meridian_food.yellow_wine": "黄酒",
@@ -43,5 +43,12 @@
   "item.meridian_food.rice_cake": "米糕",
   "item.meridian_food.rice_cake.description": "米粉蒸的甜糕。",
   "item.meridian_food.tanghulu": "糖葫芦",
-  "item.meridian_food.tanghulu.description": "裹了糖壳的山楂串。"
+  "item.meridian_food.tanghulu.description": "裹了糖壳的山楂串。",
+  "block.meridian_food.celadon_teacup": "青瓷茶盏",
+  "block.meridian_food.celadon_teacup.description": "沏好的一盏茶，盏和托都是青瓷。拿着看看，或者摆在桌上。",
+  "block.meridian_food.wine_ewer": "黑釉酒壶",
+  "block.meridian_food.wine_ewer.description": "圆肚细颈的黑釉壶，壶口塞着红布。拿着走，或者摆在桌上。",
+  "block.meridian_food.wine_bowl": "酒碗",
+  "block.meridian_food.wine_bowl.description": "粗瓷碗，倒了大半碗米酒。端在手里，或者放到桌上。",
+  "block.meridian_food.ginger_tea": "姜茶"
 }

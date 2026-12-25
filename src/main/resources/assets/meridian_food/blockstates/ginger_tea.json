@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_food:block/ginger_tea"
+    },
+    "facing=west": {
+      "model": "meridian_food:block/ginger_tea",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_food:block/ginger_tea",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_food:block/ginger_tea",
+      "y": 270
+    }
+  }
+}

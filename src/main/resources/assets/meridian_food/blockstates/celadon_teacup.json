@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_food:block/celadon_teacup"
+    },
+    "facing=west": {
+      "model": "meridian_food:block/celadon_teacup",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_food:block/celadon_teacup",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_food:block/celadon_teacup",
+      "y": 270
+    }
+  }
+}

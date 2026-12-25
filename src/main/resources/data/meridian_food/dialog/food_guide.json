@@ -467,6 +467,72 @@
       }
     },
     {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:celadon_teacup",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/celadon_teacup"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_food.celadon_teacup",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_food.celadon_teacup.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:wine_ewer",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/wine_ewer"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_food.wine_ewer",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_food.wine_ewer.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_food:wine_bowl",
+        "components": {
+          "minecraft:item_model": "meridian_food:guide/wine_bowl"
+        }
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_food.wine_bowl",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_food.wine_bowl.description"
+            }
+          ]
+        }
+      }
+    },
+    {
       "type": "minecraft:plain_message",
       "contents": {
         "translate": "guide.meridian_food.usage"

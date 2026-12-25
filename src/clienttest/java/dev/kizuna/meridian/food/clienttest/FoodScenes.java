@@ -2,6 +2,7 @@ package dev.kizuna.meridian.food.clienttest;
 
 import dev.kizuna.meridian.food.FoodKind;
 import dev.kizuna.meridian.food.FoodMod;
+import dev.kizuna.meridian.food.Tableware;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
@@ -22,10 +23,11 @@ import net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
 import org.lwjgl.glfw.GLFW;
 
-/** 截两样给人看：创造模式的「吃食茶酒」页，和暂停菜单里的图鉴（从头翻到尾）。 */
+/** 截给人看：创造模式的「吃食茶酒」页，暂停菜单里的图鉴（从头翻到尾），食具拿着和摆着的样子。 */
 public final class FoodScenes implements FabricClientGameTest {
     private static final int GUIDE_PAGES = 6;
     private static final double SCROLL = -6;
@@ -56,6 +58,8 @@ public final class FoodScenes implements FabricClientGameTest {
             context.getInput().scroll(SCROLL_TO_END);
             context.waitTicks(2);
             shoot(context, "food-guide-end");
+            context.runOnClient(client -> client.gui.setScreen(null));
+            TablewareScenes.film(context, world.getServer());
             Files.writeString(Path.of("..", "food-client-results.txt"), "success=true\n");
         } catch (IOException failure) {
             throw new UncheckedIOException(failure);
@@ -79,6 +83,10 @@ public final class FoodScenes implements FabricClientGameTest {
             if (!shown.contains(FoodMod.item(kind))) {
                 throw new AssertionError("创造页缺 " + kind);
             }
+        }
+        if (!tab.getDisplayItems().stream().map(ItemStack::getItem).toList()
+                .containsAll(Stream.of(Tableware.values()).map(kind -> FoodMod.block(kind).asItem()).toList())) {
+            throw new AssertionError("创造页缺食具");
         }
     }
 

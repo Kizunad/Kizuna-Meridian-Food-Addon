@@ -29,6 +29,17 @@
 | 米糕 | `meridian_food:rice_cake` | 4 | 0.4 | 4 |
 | 糖葫芦 | `meridian_food:tanghulu` | 3 | 0.2 | 3 |
 
+## 食具
+
+拿在手里是立体的，对着桌面或地面右键摆下，敲一下就收回来，底下没了会掉成物品。
+
+| 物品 | ID | 说明 |
+|---|---|---|
+| 青瓷茶盏 | `meridian_food:celadon_teacup` | 只是摆设，不能喝 |
+| 黑釉酒壶 | `meridian_food:wine_ewer` | 只是摆设，不能喝 |
+| 酒碗 | `meridian_food:wine_bowl` | 只是摆设，不能喝 |
+| 姜茶 | `meridian_food:ginger_tea` | 就是上面能喝的那壶：摆不下的地方右键是喝 |
+
 ## 给别的附属和数据包用
 
 - 标签：`#meridian_food:teas` 茶、`#meridian_food:wines` 酒、`#meridian_food:dishes` 吃食。合成、烹饪和货单可以直接引用。
