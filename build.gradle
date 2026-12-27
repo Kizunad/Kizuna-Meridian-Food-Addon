@@ -57,6 +57,8 @@ dependencies {
     gametestImplementation files(kizunaWorkspace.artifact('technique', 'fabric', false).path
             .replace('.jar', '-test-fixtures.jar'))
     gametestCompileOnly files(kizunaWorkspace.artifact('merchants', '', false))
+    // 交易窗的包在货币仓。
+    gametestCompileOnly files(kizunaWorkspace.artifact('currency', '', false))
 }
 
 loom {
